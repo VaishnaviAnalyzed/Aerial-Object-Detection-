@@ -130,10 +130,10 @@ The sidebar shows which models are trained.
 
 | Model | Accuracy | Precision | Recall | F1 | Train time (min) |
 |---|---|---|---|---|---|
-| Custom CNN | | | | | |
-| MobileNetV2 | | | | | |
-| ResNet50 | | | | | |
-| EfficientNetB0 | | | | | |
+| Custom CNN | 0.8 | 0.8923 | 0.617 | 0.7296 | 3.1 |
+| MobileNetV2 | 0.9814 | 0.9787 | 0.9787 | 0.9787 | 3.8 |
+| ResNet50 | 0.9814 | 0.9787 | 0.9787 | 0.9787 | 7.2 |
+| EfficientNetB0 | 0.986 | 0.9892 | 0.9787 | 0.984 | 5 |
 
 **Best model:** _to be filled_  ·  Confusion matrices and curves: see [`reports/`](reports/).
 
