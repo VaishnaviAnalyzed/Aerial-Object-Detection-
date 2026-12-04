@@ -27,7 +27,6 @@
 10. [YOLOv8 status](#-yolov8-status)
 11. [Troubleshooting](#-troubleshooting)
 12. [Limitations & future work](#-limitations--future-work)
-13. [License](#-license)
 
 ## 🔎 Overview
 Distinguishing drones from birds matters for airspace safety, wildlife protection and security. This project:
@@ -155,7 +154,5 @@ inactive until `models/yolov8_best.pt` exists.
 - Works best on images similar to the training data
 - Next: train YOLOv8 on the full detection dataset, video/real-time inference, ONNX/TFLite export
 
-## 📄 License
-Released under the MIT License, see [LICENSE](LICENSE).
 
-<div align="center">Made by <b>Your Name</b> · <a href="https://github.com/your-username">GitHub</a></div>
+<div align="center">Made by <b>Your Name</b> · <a href="https://github.com/VaishnaviAnalyzed">GitHub</a></div>
